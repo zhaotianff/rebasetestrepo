@@ -30,6 +30,8 @@ namespace rebasedemo
             int a = 0;
             int a = 3; 
             int a = 4; 
+
+            //new line code
         }
     }
 }
